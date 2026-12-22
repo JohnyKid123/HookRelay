@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>HookRelay.Core</RootNamespace>
+    <Description>Domain model and delivery primitives for HookRelay.</Description>
+  </PropertyGroup>
+</Project>
